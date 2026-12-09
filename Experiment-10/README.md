@@ -11,6 +11,10 @@ To implement a simple, safe handshake between a PLC-style controller and a micro
 5. In OpenPLC, create the corresponding command and status logic.
 6. Test the sequence with LEDs before connecting real machinery.
 
+## Output
+
+![Experiment 10 simulation output](./Experiment-10-Wokwi.jpg)
+
 ## Result
 
 A defined PLC–microcontroller handshake sequence is demonstrated without directly exposing the student breadboard to unsafe industrial voltages.

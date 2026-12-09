@@ -2,6 +2,13 @@
 
 To measure distance using an HC-SR04 and use a threshold for object detection.
 
+## Materials Required
+
+- Arduino Uno or ESP32
+- HC-SR04
+- LED/buzzer
+- Optional servo barrier
+
 ## Procedure
 
 1. Connect the sensor.

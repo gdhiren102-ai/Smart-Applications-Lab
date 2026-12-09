@@ -1,1 +1,16 @@
+## Aim
 
+To interface a DHT11 sensor with Arduino/ESP32 and display temperature and humidity values.
+
+## Procedure
+
+1. Install the DHT sensor library supported by the lab environment.
+2. Wire the DHT11 and LED.
+3. Upload the program.
+4. Open Serial Monitor at 115200 baud.
+5. Verify stable readings.
+6. Change the temperature threshold and observe the alarm output.
+
+## Result
+
+The DHT11 values are acquired successfully and the threshold alarm responds correctly.

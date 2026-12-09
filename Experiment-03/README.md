@@ -11,6 +11,10 @@ To develop a basic ESP32 application using GPIO, ADC, PWM and serial monitoring.
 5. Press the button to enable/disable PWM brightness.
 6. If the selected board differs, change GPIO numbers to match its pinout.
 
+## Output
+
+![Experiment 03 simulation output](./Experiment-03-Wokwi.jpg)
+
 ## Result
 
 The student successfully uses ESP32 GPIO, ADC and PWM in a simple control application.

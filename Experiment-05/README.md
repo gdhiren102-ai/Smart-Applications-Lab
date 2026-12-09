@@ -11,6 +11,10 @@ To measure distance using an HC-SR04 and use a threshold for object detection.
 5. Set an object threshold such as 20 cm.
 6. Move an object toward and away from the sensor and record the response.
 
+## Output
+
+![Experiment 05 simulation output](./Experiment-05-Wokwi.jpg)
+
 ## Result
 
 Distance is measured and the object threshold is used to generate an output signal.

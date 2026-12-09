@@ -11,6 +11,10 @@ To read a digital push button, control an LED, read an analog potentiometer and 
 5. Rotate the potentiometer and observe the ADC value and PWM brightness.
 6. Record minimum, midpoint and maximum readings.
 
+## Output
+
+![Experiment 02 simulation output](./Experiment-02-Wokwi.jpg)
+
 ## Result
 
 The student successfully demonstrates digital input/output, ADC reading and PWM control.

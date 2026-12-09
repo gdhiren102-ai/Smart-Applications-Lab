@@ -10,6 +10,10 @@ To implement NO/NC contacts, AND/OR logic, latch control and a simple motor perm
 4. Test start, stop and permissive behavior.
 5. Add an interlock that prevents MOTOR when PERMISSIVE is false.
 
+## Output
+
+![Experiment 08 simulation output](./EXP%208.png)
+
 ## Result
 
 A basic OpenPLC ladder control with start/stop and permissive logic is implemented and tested.

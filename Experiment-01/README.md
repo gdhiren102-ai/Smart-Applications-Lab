@@ -2,6 +2,14 @@
 
 To install and explore OpenPLC, create a basic IEC 61131-3 project and verify digital input/output mapping.
 
+## Materials Required
+
+- PC/laptop
+- OpenPLC Editor and Runtime
+- Push button or digital input
+- LED or digital output indicator
+- Optional PLC trainer / simulator
+
 ## Procedure
 
 1. Install OpenPLC Editor and Runtime appropriate to the lab PC/target.

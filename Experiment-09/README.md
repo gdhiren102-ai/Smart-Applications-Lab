@@ -10,6 +10,10 @@ To use PLC timers and counters for delayed actuation and production counting.
 4. Pulse SENSOR ten times and observe Q.
 5. Use RESET to clear the counter.
 
+## Output
+
+![Experiment 09 simulation output](./EXP%209.png)
+
 ## Result
 
 Timer and counter functions are implemented and verified through simulated input events.

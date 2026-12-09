@@ -10,6 +10,10 @@ To acquire the analog output of an MQ-series gas sensor and create a threshold-b
 4. Trigger LED/buzzer when the measured value exceeds the threshold.
 5. Record clean-air baseline and test values.
 
+## Output
+
+![Experiment 06 simulation output](./Experiment-06-Wokwi.jpg)
+
 ## Result
 
 The sensor analog signal is acquired and a threshold alarm is implemented.

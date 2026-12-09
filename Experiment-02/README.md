@@ -2,6 +2,15 @@
 
 To read a digital push button, control an LED, read an analog potentiometer and generate a variable LED brightness signal.
 
+## Materials Required
+
+- Arduino Uno/Nano
+- LED + 220 ohm resistor
+- Push button
+- 10 kOhm potentiometer
+- Breadboard and jumpers
+- USB cable
+
 ## Procedure
 
 1. Connect the LED, push button and potentiometer.

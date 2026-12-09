@@ -2,6 +2,12 @@
 
 To implement NO/NC contacts, AND/OR logic, latch control and a simple motor permissive rung in OpenPLC Ladder Logic.
 
+## Materials Required
+
+- PC with OpenPLC
+- OpenPLC Editor/Runtime
+- Optional digital I/O trainer or simulator
+
 ## Procedure
 
 1. Create variables START, STOP, PERMISSIVE and MOTOR.

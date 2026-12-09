@@ -13,6 +13,10 @@ To install and explore OpenPLC, create a basic IEC 61131-3 project and verify di
 7. Toggle the input and verify that the output follows it.
 8. Stop the PLC, change the rung to include a NOT/NC condition, rebuild and repeat.
 
+## Output
+
+![Experiment 01 simulation output](./EXP%201.png)
+
 ## Result
 
 The student successfully creates, maps and tests a basic OpenPLC program.

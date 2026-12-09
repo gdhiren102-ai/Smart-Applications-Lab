@@ -2,6 +2,15 @@
 
 To develop a basic ESP32 application using GPIO, ADC, PWM and serial monitoring.
 
+## Materials Required
+
+- ESP32 DevKit
+- LED + 220/330 ohm resistor
+- button
+- 10 kOhm potentiometer
+- Breadboard
+- USB cable
+
 ## Procedure
 
 1. Select the board in Arduino IDE and verify the serial port.

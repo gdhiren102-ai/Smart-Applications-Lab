@@ -2,6 +2,15 @@
 
 To interface a DHT11 sensor with Arduino/ESP32 and display temperature and humidity values.
 
+## Materials Required
+
+- Arduino Uno or ESP32
+- DHT11 module
+- 10kOhm pull-up if required by bare sensor
+- LED
+- Buzzer (optional)
+- Breadboard
+
 ## Procedure
 
 1. Install the DHT sensor library supported by the lab environment.

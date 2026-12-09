@@ -2,6 +2,14 @@
 
 To control common automation actuators safely using microcontrollers.
 
+## Materials Required
+
+- Arduino/ESP32
+- 1-channel relay module
+- SG90 servo
+- 28BYJ-48 + ULN2003 driver
+- Separate motor supply as required
+
 ## Procedure
 
 1. Test the relay using an LED load before any external load.

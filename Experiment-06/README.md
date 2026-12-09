@@ -2,6 +2,13 @@
 
 To acquire the analog output of an MQ-series gas sensor and create a threshold-based alarm.
 
+## Materials Required
+
+- Arduino Uno/ESP32
+- MQ-2 or MQ-135 module
+- LED
+- Buzzer
+
 ## Procedure
 
 1. Power the module and allow its required warm-up.

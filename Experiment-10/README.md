@@ -2,6 +2,14 @@
 
 To implement a simple, safe handshake between a PLC-style controller and a microcontroller using digital I/O, with an optional serial link extension.
 
+## Materials Required
+
+- OpenPLC PC/soft PLC or physical PLC trainer
+- Arduino or ESP32
+- LEDs
+- Push buttons
+- Optional opto-isolated I/O modules
+
 ## Procedure
 
 1. Define the signal table before wiring.

@@ -2,6 +2,12 @@
 
 To use PLC timers and counters for delayed actuation and production counting.
 
+## Materials Required
+
+- PC with OpenPLC Editor/Runtime.
+- Push button/digital simulator inputs.
+- Optional lamps or simulator outputs.
+
 ## Procedure
 
 1. Create TON T1 with PT = T#5s.

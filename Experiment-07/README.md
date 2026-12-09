@@ -9,6 +9,10 @@ To control common automation actuators safely using microcontrollers.
 3. Rotate the stepper 100 steps clockwise and 100 steps counter-clockwise.
 4. Add a push button that starts the sequence.
 
+## Output
+
+![Experiment 07 simulation output](./Experiment-07-Wokwi.jpg)
+
 ## Result
 
 The relay, servo and stepper motor are controlled using appropriate driver interfaces.
